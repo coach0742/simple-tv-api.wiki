@@ -29,7 +29,7 @@
   
   This would run the script every 3 hours starting at midnight.  
   
-7. When comfortable that downloads are working properly and the files are playing, change AUTO_DELETE from False to True to automatically delete downloaded recordings from the simple.tv after completion. Without this, each recording will re-download itself when the script is run. While this isn't a huge deal when on local network, it takes time.
+7. When comfortable that downloads are working properly and the files are playing, you can change AUTO_DELETE from False to True to automatically delete downloaded recordings from the simple.tv after completion.
 
   
 
