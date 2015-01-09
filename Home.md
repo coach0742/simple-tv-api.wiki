@@ -22,6 +22,14 @@
 5. Run:  
       python download.py  
   
+6. Put script into cron to download episodes at specified intervals.  
+  For example:  
+    
+    0 0,3,6,9,12,15,18,21 * * * /usr/bin/python /media/hdd/tv/.simple-tv-api/download.py  
+  
+  This would run the script every 3 hours starting at midnight.  
+  
+7. When comfortable that downloads are working properly and the files are playing, change AUTO_DELETE from False to True to automatically delete downloaded recordings from the simple.tv after completion.
 
   
 
